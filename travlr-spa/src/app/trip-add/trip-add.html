@@ -1,0 +1,14 @@
+<form (ngSubmit)="submitTrip()">
+
+  <input [(ngModel)]="trip.code" name="code" placeholder="Code">
+  <input [(ngModel)]="trip.name" name="name" placeholder="Name">
+  <input [(ngModel)]="trip.length" name="length" placeholder="Length">
+  <input [(ngModel)]="trip.start" name="start" placeholder="Start">
+  <input [(ngModel)]="trip.resort" name="resort" placeholder="Resort">
+  <input [(ngModel)]="trip.perPerson" name="perPerson" placeholder="Price">
+  <input [(ngModel)]="trip.image" name="image" placeholder="Image">
+  <textarea [(ngModel)]="trip.description" name="description" placeholder="Description"></textarea>
+
+  <button type="submit">Add Trip</button>
+
+</form>
