@@ -1,0 +1,26 @@
+##Architecture
+In this project, I used two types of frontend development: Express with Handlebars templates and an Angular single-page application (SPA). The Express frontend 
+rendered server-side HTML using MVC routing, controllers, and views. This approach loads full pages from the server. In contrast, the Angular SPA loads once
+and dynamically updates content without reloading the page. The SPA provided richer interactivity, especially for the administrative interface, while Express 
+was effective for customer-facing views.
+The backend used a NoSQL MongoDB database because the application stores travel packages and booking information in flexible JSON-like documents. MongoDB integrates
+well with Node.js and Express through Mongoose, allowing schemas and models to organize trip data efficiently.
+
+##Functionality 
+JSON is a lightweight data format used to transfer data between the frontend and backend. While JavaScript is a programming language, JSON is a structured format for
+representing data. In this project, the backend returned trip data in JSON format, and the Angular frontend consumed that JSON to display travel packages dynamically.
+Throughout development, I refactored code to improve functionality. For example, I transitioned from static HTML to Handlebars templates to dynamically render JSON data. 
+Later, I implemented Angular components to make the admin interface reusable and modular. Reusable UI components improve efficiency by reducing duplication, 
+making the application easier to maintain and scale.
+
+##Testing
+API endpoints were tested using GET, POST, PUT, and DELETE methods. GET retrieves trip data, POST creates new trips, PUT updates trips, and DELETE removes trips. 
+Testing was performed using tools like Postman and browser testing to verify proper responses from the server.
+After adding JWT authentication, testing required verifying that protected endpoints returned errors when no token was provided and allowed access when a valid 
+token was included. This demonstrated secure endpoint handling in the full stack application.
+
+##Reflection
+This course strengthened my understanding of full stack development using the MEAN stack. I developed skills in building RESTful APIs, integrating MongoDB 
+databases, structuring MVC applications, and creating dynamic SPAs using Angular. I also gained experience implementing JWT authentication and securing endpoints.
+Through this project, I improved my ability to connect frontend and backend systems, debug full stack issues, and think architecturally about application design.
+These skills make me more marketable as a developer because I can design, build, and secure complete web applications.
